@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "generator": "KiCad 8",
+  "paper": "A4",
+  "title_block": {
+    "title": "JTAG/DAP 3-Connector Relay Adapter",
+    "company": "",
+    "rev": "A",
+    "comment1": "Power from Output J3 Pin2 (+5V). Inputs' 5V pins are NC.",
+    "comment2": "MPS (J2 Pin8) high -> select Input 2; else Input 1.",
+    "comment3": "Relays: DPDT (e.g., Hongfa HFD5-DC5V or equivalent).",
+    "comment4": "KiCad 8 schematic, single sheet."
+  },
+  "schematics": [
+    {
+      "filename": "adapter.kicad_sch"
+    }
+  ],
+  "net_settings": {
+    "net_name_pattern": "Net-%N",
+    "legacy_netlist_enabled": false
+  }
+}
